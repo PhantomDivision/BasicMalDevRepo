@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SehHijacking/SehHijacking.vcxproj" Id="44ab1a1e-85ba-40d8-83fe-9a53fd1abdf3" />
+</Solution>

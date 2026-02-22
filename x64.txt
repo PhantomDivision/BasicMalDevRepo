@@ -1,0 +1,68 @@
+00007FFC59EE1104 | C3                       | ret                                     |
+00007FFC59EE1105 | CD 2E                    | int 2E                                  |
+00007FFC59EE1107 | C3                       | ret                                     |
+00007FFC59EE1108 | 0F1F8400 00000000        | nop dword ptr ds:[rax+rax],eax          |
+00007FFC59EE1110 | 4C:8BD1                  | mov r10,rcx                             |
+00007FFC59EE1113 | B8 07100000              | m00007FFC59EE1104 | C3                       | ret                                     |
+00007FFC59EE1105 | CD 2E                    | int 2E                                  |
+00007FFC59EE1107 | C3                       | ret                                     |
+00007FFC59EE1108 | 0F1F8400 00000000        | nop dword ptr ds:[rax+rax],eax          |
+00007FFC59EE1110 | 4C:8BD1                  | mov r10,rcx                             |
+00007FFC59EE1113 | B8 07100000              | mov eax,1007                            |
+00007FFC59EE1118 | F60425 0803FE7F 01       | test byte ptr ds:[7FFE0308],1           |
+00007FFC59EE1120 | 75 03                    | jne win32u.7FFC59EE1125                 |
+00007FFC59EE1122 | 0F05                     | syscall                                 |
+00007FFC59EE1124 | C3                       | ret                                     |
+00007FFC59EE1125 | CD 2E                    | int 2E                                  |
+00007FFC59EE1127 | C3                       | ret                                     |
+00007FFC59EE1128 | 0F1F8400 00000000        | nop dword ptr ds:[rax+rax],eax          |
+00007FFC59EE1130 | 4C:8BD1                  | mov r10,rcx                             |
+00007FFC59EE1133 | B8 08100000              | mov eax,1008                            |
+00007FFC59EE1138 | F60425 0803FE7F 01       | test byte ptr ds:[7FFE0308],1           |
+00007FFC59EE1140 | 75 03                    | jne win32u.7FFC59EE1145                 |
+00007FFC59EE1142 | 0F05                     | syscall                                 |
+00007FFC59EE1144 | C3                       | ret                                     |
+00007FFC59EE1145 | CD 2E                    | int 2E                                  |
+00007FFC59EE1147 | C3                       | ret                                     |
+00007FFC59EE1148 | 0F1F8400 00000000        | nop dword ptr ds:[rax+rax],eax          |
+00007FFC59EE1150 | 4C:8BD1                  | mov r10,rcx                             |
+00007FFC59EE1153 | B8 09100000              | mov eax,1009                            |
+00007FFC59EE1158 | F60425 0803FE7F 01       | test byte ptr ds:[7FFE0308],1           |
+00007FFC59EE1160 | 75 03                    | jne win32u.7FFC59EE1165                 |
+00007FFC59EE1162 | 0F05                     | syscall                                 |
+00007FFC59EE1164 | C3                       | ret                                     |                        ov eax,1007                            |
+00007FFC59EE1118 | F60425 0803FE7F 01       | test byte ptr ds:[7FFE0308],1           |
+00007FFC59EE1120 | 75 03                    | jne win32u.7FFC59EE1125                 |
+00007FFC59EE1122 | 0F05                     | syscall                                 |
+00007FFC59EE1124 | C3                       | ret                                     |
+00007FFC59EE1125 | CD 2E                    | int 2E                                  |
+00007FFC59EE1127 | C3                       | ret                                     |
+00007FFC59EE1128 | 0F1F8400 00000000        | nop dword ptr ds:[rax+rax],eax          |
+00007FFC59EE1130 | 4C:8BD1                  | mov r10,rcx                             |
+00007FFC59EE1133 | B8 08100000              | mov eax,1008                            |
+00007FFC59EE1138 | F60425 0803FE7F 01       | test byte ptr ds:[7FFE0308],1           |
+00007FFC59EE1140 | 75 03                    | jne win32u.7FFC59EE1145                 |
+00007FFC59EE1142 | 0F05                     | syscall                                 |
+00007FFC59EE1144 | C3                       | ret                                     |
+00007FFC59EE1145 | CD 2E                    | int 2E                                  |
+00007FFC59EE1147 | C3                       | ret                                     |
+00007FFC59EE1148 | 0F1F8400 00000000        | nop dword ptr ds:[rax+rax],eax          |
+00007FFC59EE1150 | 4C:8BD1                  | mov r10,rcx                             |
+00007FFC59EE1153 | B8 09100000              | mov eax,1009                            |
+00007FFC59EE1158 | F60425 0803FE7F 01       | test byte ptr ds:[7FFE0308],1           |
+00007FFC59EE1160 | 75 03                    | jne win32u.7FFC59EE1165                 |
+00007FFC59EE1162 | 0F05                     | syscall                                 |
+00007FFC59EE1164 | C3                       | ret                                     |
+
+
+
+
+
+
+1007 - NtuserMessageCall
+
+
+1008 - NtGdiBitBlt 
+
+
+100A - NtUserGetDC

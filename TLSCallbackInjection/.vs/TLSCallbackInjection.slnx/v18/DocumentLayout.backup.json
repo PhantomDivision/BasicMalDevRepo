@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thanos\\Desktop\\x\\TLSCallbackInjection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F5130C4-65F3-48EE-88E9-9AE8DF0B3B3C}|TLSCallbackInjection\\TLSCallbackInjection.vcxproj|C:\\Users\\thanos\\Desktop\\x\\TLSCallbackInjection\\TLSCallbackInjection\\tls_callback_injection.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2F5130C4-65F3-48EE-88E9-9AE8DF0B3B3C}|TLSCallbackInjection\\TLSCallbackInjection.vcxproj|solutionrelative:TLSCallbackInjection\\tls_callback_injection.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tls_callback_injection.c",
+              "DocumentMoniker": "C:\\Users\\thanos\\Desktop\\x\\TLSCallbackInjection\\TLSCallbackInjection\\tls_callback_injection.c",
+              "RelativeDocumentMoniker": "TLSCallbackInjection\\tls_callback_injection.c",
+              "ToolTip": "C:\\Users\\thanos\\Desktop\\x\\TLSCallbackInjection\\TLSCallbackInjection\\tls_callback_injection.c",
+              "RelativeToolTip": "TLSCallbackInjection\\tls_callback_injection.c",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAwwLEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-12T17:00:46.597Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

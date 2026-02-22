@@ -1,0 +1,3 @@
+﻿  sseh_hijacking.c
+C:\Users\thanos\Desktop\x\SehHijacking\SehHijacking\sseh_hijacking.c(39,12): warning C4477: 'printf' : format string '%p' requires an argument of type 'void *', but variadic argument 1 has type 'DWORD64'
+  SehHijacking.vcxproj -> C:\Users\thanos\Desktop\x\SehHijacking\x64\Debug\SehHijacking.exe

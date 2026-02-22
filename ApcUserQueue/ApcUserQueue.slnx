@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ApcUserQueue/ApcUserQueue.vcxproj" Id="eb40948f-5c2f-4d4f-961c-1febdb364542" />
+</Solution>

@@ -1,0 +1,3 @@
+﻿  Assembling timer_syscall.asm...
+  timer_queue.c
+  TimerQueue.vcxproj -> C:\Users\thanos\Desktop\x\TimerQueue\x64\Debug\TimerQueue.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thanos\\Desktop\\x\\ApcUserQueue\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB40948F-5C2F-4D4F-961C-1FEBDB364542}|ApcUserQueue\\ApcUserQueue.vcxproj|C:\\Users\\thanos\\Desktop\\x\\ApcUserQueue\\ApcUserQueue\\ApcQueue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EB40948F-5C2F-4D4F-961C-1FEBDB364542}|ApcUserQueue\\ApcUserQueue.vcxproj|solutionrelative:ApcUserQueue\\ApcQueue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApcQueue.c",
+              "DocumentMoniker": "C:\\Users\\thanos\\Desktop\\x\\ApcUserQueue\\ApcUserQueue\\ApcQueue.c",
+              "RelativeDocumentMoniker": "ApcUserQueue\\ApcQueue.c",
+              "ToolTip": "C:\\Users\\thanos\\Desktop\\x\\ApcUserQueue\\ApcUserQueue\\ApcQueue.c",
+              "RelativeToolTip": "ApcUserQueue\\ApcQueue.c",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-12T07:25:19.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

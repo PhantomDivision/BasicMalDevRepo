@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DirectSysCalls/DirectSysCalls.vcxproj" Id="cda224ff-0238-4fcc-99a8-617f560de250" />
+</Solution>
